@@ -29,7 +29,7 @@ TARGETS_FILE = os.path.join(MONITOR_DIR, "targets.json")
 HASHES_FILE = os.path.join(MONITOR_DIR, "hashes.json")
 REPORT_FILE = os.path.join(MONITOR_DIR, "report.md")
 
-FIRECRAWL_API = "https://api.firecrawl.dev/v1/scrape"
+FIRECRAWL_API = "https://api.firecrawl.dev/v2/scrape"  # v1 已于 2026-12-10 下线（返回 410），必须用 v2
 MAX_RETRIES = 2   # 每个目标失败时最多重试 2 次：过滤网络抖动造成的误报
 SLEEP_BETWEEN = 6  # 目标之间歇 6 秒：Firecrawl 免费档约每分钟限流 20 次，
                    # 歇太短会吃 429（2026-09-30 第一次运行已踩过坑）
